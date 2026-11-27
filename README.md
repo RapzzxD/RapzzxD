@@ -10,6 +10,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=RapzzxD&label=Profile+Views&color=0e75b6&style=for-the-badge" />
 <img src="https://img.shields.io/github/followers/RapzzxD?label=Followers&style=for-the-badge&color=blue" />
+<img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/RapzzxD&query=$.public_repos&label=Public%20Repos&style=for-the-badge&color=brightgreen&logo=github" />
 
 </div>
 
