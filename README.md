@@ -1,37 +1,51 @@
-<div align="center">
+<h1 align="center">Halo, saya RapzzxD 👋</h1>
+<h3 align="center">[Profesi/Tagline Anda]</h3>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=RapzzxD&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=35"/>
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+profile!;Developer+%7C+Problem+Solver;Open+Source+Enthusiast;Always+Learning+New+Things" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=RapzzxD&label=Profile+Views&color=0e75b6&style=for-the-badge" />
-<img src="https://img.shields.io/github/followers/RapzzxD?label=Followers&style=for-the-badge&color=blue" />
-<img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/RapzzxD&query=$.public_repos&label=Public%20Repos&style=for-the-badge&color=brightgreen&logo=github" />
-
-</div>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?lines=Developer;Problem+Solver;Open+Source+Enthusiast&center=true&width=500&height=50">
+</p>
 
 ---
 
-<div align="center">
+### 🚀 Tentang Saya
 
-## 💫 About Me
+- 🔭 Saat ini mengerjakan: **[nama project]**
+- 🌱 Sedang belajar: **[skill yang dipelajari]**
+- 💬 Tanya saya soal: **[topik yang dikuasai]**
+- 📫 Hubungi saya: **[email/linkedin]**
+- ⚡ Fun fact: **[fun fact]**
 
-</div>
+---
 
-```yaml
-name: RapzzxD
-located_in: Indonesia
-current_job: [Profesi Anda]
-education: [Pendidikan Anda]
-fields_of_interests:
-  - Web Development
-  - Open Source
-  - [Minat lain]
-currently_learning: [Skill yang dipelajari]
-hobbies:
-  - Coding
-  - [Hobi lain]
+### 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,python,html,css,react,nodejs,git,github,vscode,linux" />
+</p>
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=RapzzxD&show_icons=true&theme=tokyonight" height="165">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RapzzxD&layout=compact&theme=tokyonight" height="165">
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RapzzxD&theme=tokyonight">
+</p>
+
+---
+
+### 📫 Connect With Me
+
+<p align="center">
+  <a href="https://linkedin.com/in/USERNAME"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://instagram.com/USERNAME"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
+  <a href="mailto:email@anda.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=RapzzxD&label=Profile%20views&color=0e75b6&style=flat">
+</p>
